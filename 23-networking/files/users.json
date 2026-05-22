@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "name": "Ogbaga Gabriel",
+      "Age": "23",
+      "Role": "admin",
+      "password": "123333",
+      "email": "Gabriel@gmail.com"
+    },
+    {
+      "name": "joe john",
+      "Age": "34",
+      "Role": "doctor",
+      "password": "screct",
+      "email": "joe@gmail.com"
+    },
+    {
+      "name": "Emma joshua",
+      "Age": "16",
+      "Role": "moredractor",
+      "password": "password",
+      "email": "emma@gmail.com"
+    }
+  ]
+}

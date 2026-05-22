@@ -1,0 +1,303 @@
+{
+  "product": [
+    {
+      "price": 26,
+      "category": "beverages",
+      "title": "apple drinks",
+      "stock": 90,
+      "descripution": "better orange drink for your body and your children ",
+      "company": "apple ",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "price": "80",
+      "category": "meal",
+      "title": "bread",
+      "company": "sunday group of company",
+      "description": "good bread ready to be eaten"
+    },
+    {
+      "id": "3",
+      "price": "24",
+      "category": "noodles",
+      "title": "beans",
+      "company": "iruka group",
+      "description": "good beans ready to be eaten"
+    },
+    {
+      "price": "23",
+      "category": "milk",
+      "title": "tea",
+      "company": "iruka",
+      "description": "this is a good tea",
+      "id": "JeF4A-TzutA"
+    },
+    {
+      "price": "",
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "azJKKSQaSXg"
+    },
+    {
+      "price": "",
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "gFEvz8oRjj0"
+    },
+    {
+      "price": "",
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "LnftkzmoP8w"
+    },
+    {
+      "price": "",
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "0OP2LKWPCHg"
+    },
+    {
+      "price": "",
+      "category": "",
+      "company": "",
+      "description": "",
+      "id": "2bfd-PomiXI"
+    },
+    {
+      "price": "23",
+      "category": "cat",
+      "title": "beab",
+      "company": "jd,vvjk;ck",
+      "description": "jckuscculm",
+      "id": "TbVPx1D2duw"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "edbvvxrRqUs"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "zfbho6Pwq8I"
+    },
+    {
+      "price": 29,
+      "category": "Food ",
+      "title": "rice",
+      "company": "Rice company",
+      "description": "we produce rice in this company for the betterment of humanity",
+      "id": "895-X9GQmiw"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "ou_O5qZQV-I"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "hkFhXfpYE7o"
+    },
+    {
+      "price": 14,
+      "category": "jbjk ",
+      "title": "vj;c",
+      "company": "gjgggggg",
+      "description": "",
+      "id": "KcMYP3llNZ4"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "a573riUKyVU"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "pGeQfkh4HOs"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "yuJ46zbSDg0"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "df_ByhoGIX4"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "UopTtNEk6uw"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "9uj1_iBTRfE"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "gwzBoazB_mE"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "la5xFLzVP2Q"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "TynYSFhSPY8"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "ZbOYF4Jgw-A"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "mZ8nt4MTEGs"
+    },
+    {
+      "price": 23,
+      "category": "food",
+      "title": "good",
+      "company": "iruka",
+      "description": "you are a  good boy",
+      "id": "o92BoJe6rb0"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "nxWUM_-CgtA"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "8T8TKScumc8"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "u172nS78HKA"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "qlxC1Ix9J5E"
+    },
+    {
+      "price": 0,
+      "category": "",
+      "title": "",
+      "company": "",
+      "description": "",
+      "id": "z0ku_4-6Ulc"
+    }
+  ],
+  "users": [
+    {
+      "Name": "good man",
+      "occupation": "developer",
+      "Email": "ogbagairukagabriel@gmail.com",
+      "Gender": "gender",
+      "Job": "software engineer",
+      "id": "qmH-3MSJxXo"
+    },
+    {
+      "Name": "ogbaga iruka gabriel",
+      "occupation": "developer",
+      "Email": "ogbagairukagabriel@gmail.com",
+      "Gender": "female",
+      "Job": "software engineer",
+      "id": "v72zv2MDO0M"
+    },
+    {
+      "Name": "ebukachukwu",
+      "occupation": "game developer",
+      "Email": "username@gmail.com",
+      "Gender": "male",
+      "Job": "machanical engineer",
+      "id": "CokxKFH0vlE"
+    },
+    {
+      "Name": "chinoso",
+      "occupation": "game developer",
+      "Email": "username@gmail.com",
+      "Gender": "gender",
+      "Job": "game player",
+      "id": "L1Jar7-JEfM"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

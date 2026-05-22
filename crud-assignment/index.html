@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&amp;family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;display=swap"
+      rel="stylesheet"
+    />
+
+    <title>building json database</title>
+
+    <link rel="stylesheet" href="/crud-assignment/app.css" />
+  </head>
+
+  <body>
+    <main>
+      <h1>json database</h1>
+
+      <form id="product-form">
+        <input type="text" id="Name" placeholder="Name" />
+
+        <input type="text" id="occupation" placeholder="occupation" />
+
+        <input type="email" id="Email" placeholder="Email" />
+
+        <input type="text" id="Gender" placeholder="Gender" />
+
+        <input type="text" id="Job" placeholder="Job" />
+
+        <button type="submit" class="send-btn">Add Product</button>
+      </form>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>occupation</th>
+            <th>Email</th>
+            <th>Gender</th>
+            <th>Job</th>
+          </tr>
+        </thead>
+
+        <tbody id="tbody"></tbody>
+      </table>
+    </main>
+    <script src="/crud-assignment/app.js"></script>
+  </body>
+</html>

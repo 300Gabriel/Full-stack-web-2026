@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>javascript-DOM</title>
+  </head>
+  <body>
+    <h1>welcome to javascript- DOM manipulation</h1>
+    <p>building a nice crousel| slide</p>
+
+    <div class="carousel">
+      <div class="carousel-inner">
+        <!-- slides -->
+        <div class="carousel-item active">
+          <img src="/18-carousel/IRU.png" alt="slide 1" />
+        </div>
+        <div class="carousel-item">
+          <img src="/18-carousel/london.jpg" alt="slide 2" />
+        </div>
+        <div class="carousel-item">
+          <img src="/18-carousel/unn.jpg" alt="slide 3 " />
+        </div>
+      </div>
+    </div>
+
+    <!-- controls -->
+    <button class="prev" onclick="moveSlide(-1)">&#10096;</button>
+    <button class="next" onclick="moveSlide(1)">&#10097;</button>
+
+    <script src="app.js"></script>
+  </body>
+</html>

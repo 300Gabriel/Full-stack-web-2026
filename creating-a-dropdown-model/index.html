@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pop-up dropdown</title>
+    <h1>hello guys we are building or creating the dropdown box today</h1>
+  </head>
+  <body>
+    <style>
+      .btn {
+        background-color: crimson;
+        width: 80px;
+        height: auto;
+        padding: 5px;
+        cursor: pointer;
+        border: none;
+        border-radius: 1px;
+      }
+      .Main-model {
+        z-index: 1;
+        position: fixed;
+        display: none;
+        overflow: scroll;
+        padding-top: 100px;
+        width: 100%;
+        height: 100%;
+        left: 0;
+        top: 0;
+        background-color: coral;
+      }
+      .child-model {
+        margin: auto;
+        padding: 20px;
+        width: 80%;
+        background-color: #fefefe;
+        border: 1px solid gray;
+      }
+
+      .closes-btn {
+        float: right;
+        font-size: 80px;
+        color: #aaaaaa;
+        font-weight: 400;
+      }
+      .closes-btn:hover .closes-btn:focus {
+        color: black;
+        text-decoration: none;
+        cursor: pointer;
+      }
+    </style>
+
+    <main>
+      <button class="btn">Open MOdel</button>
+
+      <div class="Main-model">
+        <div class="child-model">
+          <span id="closes-btn">&times;</span>
+          <h4>there are some color here</h4>
+          <p>there are some animation today</p>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>

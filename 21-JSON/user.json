@@ -1,0 +1,28 @@
+{
+  "user": [
+    {
+      "name": "kenneth",
+      "age": 36,
+      "job": "software developer",
+      "courses": ["economics", "maths", "history", "senice"]
+    },
+    {
+      "name": "kenneth",
+      "age": 36,
+      "job": "software developer",
+      "courses": ["economics", "maths", "history", "senice"]
+    },
+    {
+      "name": "John Doe ",
+      "age": 26,
+      "job": "software enginer",
+      "courses": ["Physics", "maths", "Further maths", "senice"]
+    },
+    {
+      "name": "jessica Doe",
+      "age": 16,
+      "job": "software guru",
+      "courses": ["economics", "maths", "history", "senice"]
+    }
+  ]
+}
